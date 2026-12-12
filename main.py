@@ -1,19 +1,19 @@
-"""Confession printer for the works-on-my-machine excuse bounty."""
+"""One-line luxury recipe printer for the 3-ingredient bounty."""
 
-# Production broke; the laptop remains smugly green.
-ALIBI_LINE = "It works on my machine — mine still has the undocumented FEATURE_X=banana env var from March, and yours died at 09:41 in front of the client because prod reads that variable as a timezone."
+# Three cheap ingredients, one expensive illusion, zero garnish theatre.
+PANTRY_LINE = "Eggs, butter, and chives: soft-scramble the eggs low and slow, fold in butter browned to hazelnut off the heat, shower chives — a $28 hotel breakfast for pocket change."
 
 
-def confess_the_difference():
+def plate_the_recipe():
     try:
-        logbook = open('/output/entry.txt', 'w', encoding='utf-8')
+        skillet = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        logbook = open('output/entry.txt', 'w', encoding='utf-8')
-    with logbook:
-        logbook.write(ALIBI_LINE)
-    print(ALIBI_LINE)
+        skillet = open('output/entry.txt', 'w', encoding='utf-8')
+    with skillet:
+        skillet.write(PANTRY_LINE)
+    print(PANTRY_LINE)
 
 
-confess_the_difference()
+plate_the_recipe()
