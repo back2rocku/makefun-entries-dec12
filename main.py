@@ -1,19 +1,19 @@
-"""One-line luxury recipe printer for the 3-ingredient bounty."""
+"""Last-words printer for a laptop dying at one percent."""
 
-# Three cheap ingredients, one expensive illusion, zero garnish theatre.
-PANTRY_LINE = "Eggs, butter, chives: soft-scramble low and slow, fold in butter browned to hazelnut off the heat, shower chives — a $28 hotel breakfast for pocket change."
+# The fan is screaming its final chorus; make it count.
+FINAL_WHIR = "Tell my fan I loved her. Also, your passwords are in a folder called 'definitely not passwords'."
 
 
-def plate_the_recipe():
+def whisper_the_last_line():
     try:
-        skillet = open('/output/entry.txt', 'w', encoding='utf-8')
+        screen = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        skillet = open('output/entry.txt', 'w', encoding='utf-8')
-    with skillet:
-        skillet.write(PANTRY_LINE)
-    print(PANTRY_LINE)
+        screen = open('output/entry.txt', 'w', encoding='utf-8')
+    with screen:
+        screen.write(FINAL_WHIR)
+    print(FINAL_WHIR)
 
 
-plate_the_recipe()
+whisper_the_last_line()
