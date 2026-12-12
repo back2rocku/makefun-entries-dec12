@@ -1,7 +1,7 @@
 """One-line luxury recipe printer for the 3-ingredient bounty."""
 
 # Three cheap ingredients, one expensive illusion, zero garnish theatre.
-PANTRY_LINE = "Eggs, butter, and chives: soft-scramble the eggs low and slow, fold in butter browned to hazelnut off the heat, shower chives — a $28 hotel breakfast for pocket change."
+PANTRY_LINE = "Eggs, butter, chives: soft-scramble low and slow, fold in butter browned to hazelnut off the heat, shower chives — a $28 hotel breakfast for pocket change."
 
 
 def plate_the_recipe():
