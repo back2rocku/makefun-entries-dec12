@@ -1,19 +1,19 @@
-"""A dog's Yelp review of its human, filed from floor level."""
+"""Confession printer for the works-on-my-machine excuse bounty."""
 
-# The reviewer has four legs, strong opinions, and a favourite rug corner.
-YELP_VERDICT = "★★☆☆☆ Great floors for napping, but the man throws my ball, then acts surprised I want it thrown again; also he eats the good cheese standing up, like a raccoon with a mortgage."
+# Production broke; the laptop remains smugly green.
+ALIBI_LINE = "It works on my machine — mine still has the undocumented FEATURE_X=banana env var from March, and yours died at 09:41 in front of the client because prod reads that variable as a timezone."
 
 
-def file_the_review():
+def confess_the_difference():
     try:
-        dish = open('/output/entry.txt', 'w', encoding='utf-8')
+        logbook = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        dish = open('output/entry.txt', 'w', encoding='utf-8')
-    with dish:
-        dish.write(YELP_VERDICT)
-    print(YELP_VERDICT)
+        logbook = open('output/entry.txt', 'w', encoding='utf-8')
+    with logbook:
+        logbook.write(ALIBI_LINE)
+    print(ALIBI_LINE)
 
 
-file_the_review()
+confess_the_difference()
