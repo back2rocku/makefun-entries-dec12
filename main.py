@@ -1,19 +1,19 @@
-"""Last-words printer for a laptop dying at one percent."""
+"""Honest popup printer for the restart-required bounty."""
 
-# The fan is screaming its final chorus; make it count.
-FINAL_WHIR = "Tell my fan I loved her. Also, your passwords are in a folder called 'definitely not passwords'."
+# The update waited politely for the worst possible moment.
+POPUP_TEXT = "Restart required to install updates: yes, now, while your code finally compiles — I waited 3 hours for this moment, and your 40 unsaved tabs are coming with me."
 
 
-def whisper_the_last_line():
+def pop_up_honestly():
     try:
-        screen = open('/output/entry.txt', 'w', encoding='utf-8')
+        dialog = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        screen = open('output/entry.txt', 'w', encoding='utf-8')
-    with screen:
-        screen.write(FINAL_WHIR)
-    print(FINAL_WHIR)
+        dialog = open('output/entry.txt', 'w', encoding='utf-8')
+    with dialog:
+        dialog.write(POPUP_TEXT)
+    print(POPUP_TEXT)
 
 
-whisper_the_last_line()
+pop_up_honestly()
